@@ -1,2 +1,9 @@
-﻿// See https://aka.ms/new-console-template for more information
-Console.WriteLine("Hello, World!");
+﻿class Program
+{
+    static void Main(string[] args)
+    {
+
+        DataGeneric<string> data = new DataGeneric<string>("103022400071");
+        data.PrintData();
+    }
+}
